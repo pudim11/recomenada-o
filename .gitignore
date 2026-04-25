@@ -1,0 +1,9 @@
+data/
+*.pt
+*.tsv
+*.csv
+*.png
+__pycache__/
+.venv/
+wandb/
+checkpoints/

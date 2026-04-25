@@ -1,0 +1,26 @@
+# config.yaml
+# separar config do código é padrão de qualquer projeto sério
+
+model:
+  embedding_dim: 256
+  num_heads: 8
+  dropout: 0.2
+  user_id_dim: 64       # dimensão do long-term embedding (por ID)
+  max_title_len: 20
+  max_history: 50
+
+training:
+  batch_size: 64
+  epochs: 10
+  learning_rate: 1e-4
+  neg_samples: 4        
+  warmup_steps: 1000
+
+bert:
+  model_name: "distilbert-base-uncased"
+  output_dim: 768
+  cache_path: "data/news_emb_cache.pt"
+
+paths:
+  train_dir: "data/MINDsmall_train"
+  dev_dir: "data/MINDsmall_dev"
